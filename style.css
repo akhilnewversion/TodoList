@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html, body{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(135deg, #71b7e6, #9b59b6);
+}
+.container{
+    position: absolute;
+    top: 10px;
+   min-height: 200px;
+    width: 40%;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 60px rgb(0,0,0,1);
+}
+.container h1{
+    text-align: center;
+    padding: 20px 0;
+    color: #333;
+    font-weight: 800;
+    position: relative;
+}
+.container #notes{
+    
+    position: absolute;
+    top: 5px ;
+    left:0;
+    height: 70px;
+    width: 70px;
+}
+.container .input-section{
+    width: 100%;
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.container #taskInput{
+    width: 90%;
+    height: 40px;
+    border-radius: 20px;
+    border: 2px solid #9b59b6;
+    background-color: #edeefe;
+    outline: none;
+    padding: 0 15px;
+    font-size: 16px;
+    position: relative;
+}
+.container #addTaskBtn{
+    position: absolute;
+    right: 10px;
+    /* margin-top: 20px; */
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: #9b59b6;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+ul li{
+    list-style-type: none;
+    font-size: 17px;
+    padding: 17px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+ul li::before{
+    content: '';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url("https://icons.veryicon.com/png/o/miscellaneous/outgoing-system/unchecked-25.png");
+    background-size: cover;
+    object-fit:cover;
+    object-position: center;
+    top: 12px;
+    left: 8px;
+} 
+    ul li.checked{
+        color: #555;
+        text-decoration: line-through;
+    }
+    ul li.checked::before{
+        background-image: url("https://static.vecteezy.com/system/resources/previews/010/152/436/original/tick-check-mark-icon-sign-symbol-design-free-png.png");
+    }
+    ul li:hover{
+        background-color: #edeefe;
+        border-radius: 20px;
+    }
+    
+    ul li span{
+        position: absolute;
+        right: 10px;
+        top: 5px;
+
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 22px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+    }
+    ul li span:hover{
+        background-color: #edeefe;
+    }
+
